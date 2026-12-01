@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Mohamed Aslam N | **Reg. No.:** | 26007392 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 1.12.2026 | **Batch / Section:** |26ODJ088 |
 
 ---
 
@@ -91,44 +91,31 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ## TABULATION
 
-### A. Line regulation (RL = __100______ Ω, constant)
-
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-
-| 1 | 12 | 5.14 |
-| 2 | 13 | 5.16 |
-| 3 | 14 | 5.17 |
-| 4 | 15 | 5.17 |
-| 5 | 16 | 5.18 |
-| 6 | 17 | 5.19 |
+### A. Line regulation (RL =100 Ω, constant)
 
 
-### B. Load regulation (Vin = ___15____ V, constant; VNL = ____5.2____ V)
-
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|s.no|load resistance|output voltage|
-| 1 | 100 | 5.19 |
-| 2 | 200 | 5.20 |
-| 3 | 300 | 5.20 |
-| 4 | 400 | 5.21 |
-| 5 | 500 | 5.21 |
-| 6 | 600 | 5.22 |
+![alt text](20261201_230555.jpg)
 
 
-## FORMULAE
+### B. Load regulation (Vin = 15 V, constant; VNL = 5.2 V)
+
+![alt text](20261201_230829.jpg)
+
+
+FORMULAE:
 
 - **% Line regulation = (ΔVo / ΔVin) × 100**
 - **% Load regulation = (VNL − VFL) / VFL × 100**
 - **Series resistance Rs = (Vin − Vz) / (Iz + IL)**
 
-ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
+Δoltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
 
 ## MODEL GRAPH
 
 
 ### A. Line regulation (Vin vs Vo)
 
-![alt text](20261201_223526.jpg)
+![alt text](20261201_230954.jpg)
 
 **Figure 5:** Line regulation characteristics
 
